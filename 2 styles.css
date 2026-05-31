@@ -1,0 +1,240 @@
+/* RESET REGLAS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0b0f19; /* Azul noche muy oscuro */
+    color: #e2e8f0;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    color: #ffb7c5; /* Rosa Pastel brillante */
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(255, 183, 197, 0.3);
+}
+
+/* PORTADA MÁGICA (GALAXY) */
+.xv-hero {
+    background: linear-gradient(rgba(11, 15, 25, 0.6), rgba(11, 15, 25, 0.85)), 
+                url('https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1000') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.xv-welcome {
+    letter-spacing: 5px;
+    font-size: 0.85rem;
+    color: #a5b4fc;
+}
+
+.xv-hero h1 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 10px;
+    color: #fff;
+    font-weight: 300;
+}
+
+.name {
+    font-size: 5rem !important;
+    color: #ffb7c5 !important;
+    margin: 10px 0;
+    animation: pulse 3s infinite;
+}
+
+.stars-divider {
+    color: #a5b4fc;
+    letter-spacing: 10px;
+    margin: 15px 0;
+}
+
+.xv-date {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+/* RECUADRO DE FRASE */
+.phrase-section {
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #0b0f19, #121826);
+}
+
+.phrase {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    max-width: 500px;
+    margin: 0 auto;
+    color: #cbd5e1;
+    line-height: 1.4;
+}
+
+/* TARJETAS DE DETALLES */
+.xv-details {
+    background-color: #121826;
+    padding: 60px 20px;
+}
+
+.xv-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.xv-card {
+    background: #1e293b;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    border: 1px solid #334155;
+}
+
+.premium-card {
+    border: 1px solid #ffb7c550;
+    background: linear-gradient(145deg, #1e293b, #2e1c2b); /* Toque morado/rosa oscuro */
+}
+
+.xv-card h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.xv-card p {
+    font-size: 0.95rem;
+    margin: 6px 0;
+    color: #94a3b8;
+}
+
+/* BOTONES */
+.btn-xv {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    border: 1px solid #a5b4fc;
+    color: #a5b4fc;
+}
+
+.btn-outline:hover {
+    background: #a5b4fc;
+    color: #0b0f19;
+}
+
+.btn-solid {
+    background: #ffb7c5;
+    color: #0b0f19;
+}
+
+.btn-solid:hover {
+    background: #fff;
+    transform: translateY(-2px);
+}
+
+/* MESA DE REGALOS */
+.gifts-section {
+    padding: 60px 20px;
+    background: #0b0f19;
+}
+
+.gifts-section p {
+    color: #94a3b8;
+    max-width: 450px;
+    margin: 0 auto 25px auto;
+    font-size: 0.95rem;
+}
+
+.gifts-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gift-option {
+    background: #1e293b;
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: 1px dashed #475569;
+}
+
+.gift-option p {
+    margin: 0;
+    color: #fff;
+}
+
+/* RSVP */
+.xv-rsvp {
+    background: #121826;
+    padding: 60px 20px;
+}
+
+.pass-box {
+    background: rgba(255, 183, 197, 0.1);
+    border: 1px solid #ffb7c530;
+    padding: 12px;
+    display: inline-block;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.pass-box p {
+    color: #ffb7c5;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover {
+    background: #1ebd58;
+    transform: scale(1.02);
+}
+
+footer {
+    background: #090d16;
+    padding: 25px;
+    color: #475569;
+    font-size: 0.8rem;
+    border-top: 1px solid #1e293b;
+}
+
+/* ANIMACIÓN PULSO */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); text-shadow: 0 0 15px rgba(255, 183, 197, 0.5); }
+    100% { transform: scale(1); }
+}
+
+/* CONTROL RESPONSIVE */
+@media (max-width: 480px) {
+    .name { font-size: 3.5rem !important; }
+    h2 { font-size: 2.2rem; }
+    .gifts-container { flex-direction: column; gap: 10px; align-items: center; }
+    .gift-option { width: 80%; }
+}
